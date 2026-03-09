@@ -1,0 +1,116 @@
+:root {
+  --obsidian: #0b0b0c;
+  --charcoal: #1a1a1b;
+  --gold: #d4af37;
+  --gold-muted: #aa8c2c;
+  --slate: #4a4a4b;
+  --white: #ffffff;
+  --bg-gradient: linear-gradient(135deg, #0b0b0c 0%, #1a1a1b 100%);
+  --accent-gradient: linear-gradient(90deg, #d4af37 0%, #f9e29b 100%);
+
+  font-family: 'Outfit', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--white);
+  background-color: var(--obsidian);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--bg-gradient);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.02em;
+}
+
+section {
+  padding: 8rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.gold-text {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.premium-btn {
+  padding: 1rem 2rem;
+  background: var(--accent-gradient);
+  border: none;
+  border-radius: 4px;
+  color: var(--obsidian);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.875rem;
+}
+
+.premium-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+}
+
+.outline-btn {
+  padding: 1rem 2rem;
+  background: transparent;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  color: var(--gold);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.875rem;
+}
+
+.outline-btn:hover {
+  background: var(--gold);
+  color: var(--obsidian);
+}
+
+.card {
+  background: rgba(26, 26, 27, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  padding: 2.5rem;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  transition: border 0.3s ease;
+}
+
+.card:hover {
+  border-color: var(--gold);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
